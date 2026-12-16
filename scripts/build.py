@@ -114,7 +114,7 @@ def locs_json():
 
 
 def footer():
-    locs = "".join(f'<li><a href="{l["url"]}">{E(l["name"])}</a></li>' for l in S["locations"])
+    locs = "".join(f'<li><a href="{l["url"] or "/locations/#" + l["slug"]}">{E(l["name"])}</a></li>' for l in S["locations"])
     return f"""<footer class="site-footer"><div class="wrap">
   <div class="foot-grid">
     <div>
@@ -470,7 +470,7 @@ def sms():
     <h2 style="margin-top:0">Program details</h2>
     <table>
       <tr><th>Program</th><td>{b} Customer Texts</td></tr>
-      <tr><th>Sender</th><td>{b} and its local locations (Havok Restoration Bay Area; Havok Restoration of Central PA; Havok Restoration of San Diego; Havok Biohazard of Central Valley), including their Habio and Framewell service lines</td></tr>
+      <tr><th>Sender</th><td>{b} and its local locations (Havok Restoration Bay Area; Havok Restoration of Central PA; Havok Restoration of San Diego; Havok Biohazard of Central Valley)</td></tr>
       <tr><th>Job &amp; service texts</th><td>Appointment confirmations and reminders, crew arrival updates, job status and milestones, requests for photos or documents, estimates, invoices and payment notices, satisfaction surveys. Frequency varies with your job.</td></tr>
       <tr><th>Marketing</th><td>None. This program sends no marketing or promotional messages.</td></tr>
       <tr><th>Cost</th><td>Message and data rates may apply. {b} does not charge for texts.</td></tr>
@@ -495,7 +495,7 @@ def sms():
   <div class="bubbles" data-reveal>
     <div class="bubble"><small>Opt-in confirmation</small>Havok Restoration: You&rsquo;re subscribed to job and service texts. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</div>
     <div class="bubble"><small>Arrival update</small>Havok Restoration: Hi Dana, your crew lead Marco is about 25 minutes out. Reply here with any access instructions. Reply STOP to opt out.</div>
-    <div class="bubble"><small>Job status</small>Havok Restoration: Day 3 drying readings are in and your kitchen subfloor is down to 14%. View photos and readings: https://track.havokrestoration.com/j/7Q2K. Reply STOP to opt out.</div>
+    <div class="bubble"><small>Job status</small>Havok Restoration: Day 3 drying readings are in and your kitchen subfloor is down to 14%. Your crew lead will walk you through the photos and readings at today&rsquo;s visit. Reply STOP to opt out.</div>
     <div class="bubble"><small>Document request</small>Havok Restoration: Hi Dana, your adjuster asked for a copy of your policy declarations page. Reply with a photo of it or email it to us. Reply STOP to opt out.</div>
     <div class="bubble"><small>HELP reply</small>Havok Restoration: For help, call your local Havok location or email {S['email']}. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out.</div>
     <div class="bubble"><small>STOP reply</small>Havok Restoration: You&rsquo;ve been unsubscribed and will receive no further messages. Reply START to resubscribe.</div>
