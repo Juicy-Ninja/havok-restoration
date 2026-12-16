@@ -36,12 +36,12 @@
   ],
   "redirects": [
     {
-      "source": "/find-a-havok-restoration-location-usa",
+      "source": "/find-a-havok-restoration-location-usa{/}?",
       "destination": "/locations/",
       "permanent": true
     },
     {
-      "source": "/find-a-havok-restoration-location",
+      "source": "/find-a-havok-restoration-location{/}?",
       "destination": "/locations/",
       "permanent": true
     }
