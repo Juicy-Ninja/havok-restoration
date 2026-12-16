@@ -22,11 +22,11 @@ SITE = {
     "locations": [
         {
             "slug": "bay-area",
-            "name": "Havok Restoration Bay Area",
+            "name": "Havok Restoration of the Bay Area",
             "region": "San Francisco Bay Area, California",
-            "areas": "East Bay, Tri-Valley, South Bay, Peninsula",
+            "areas": "San Francisco, Oakland, Hayward, Fremont, Union City, Livermore, Palo Alto, Mountain View, Daly City",
             "url": "https://bayarea.havokrestoration.com/",
-            "phone": "",
+            "phone": "(510) 399-2648",
             "img": "/media/crew.webp",
             "alt": "Havok crew unloading drying equipment at dawn (illustrative)",
             "zips": [[940, 951]],
@@ -46,9 +46,9 @@ SITE = {
             "slug": "san-diego",
             "name": "Havok Restoration of San Diego",
             "region": "San Diego County, California",
-            "areas": "San Diego and surrounding communities",
-            "url": "",
-            "phone": "",
+            "areas": "San Diego, Chula Vista, National City, El Cajon, Carlsbad, Oceanside, Rancho Santa Fe",
+            "url": "https://sandiego.havokrestoration.com/",
+            "phone": "(619) 330-8005",
             "img": "/media/water.webp",
             "alt": "Standing water on a floor after a pipe failure (illustrative)",
             "zips": [[919, 921]],
@@ -57,9 +57,9 @@ SITE = {
             "slug": "central-valley",
             "name": "Havok Biohazard of Central Valley",
             "region": "Central Valley, California",
-            "areas": "Biohazard, trauma, hoarding and specialty cleaning across the Central Valley",
-            "url": "",
-            "phone": "",
+            "areas": "Biohazard cleaning in Stockton, Modesto, Fresno, Bakersfield, Merced, Turlock, Manteca, Tracy",
+            "url": "https://centralvalley.havokbiohazard.com/",
+            "phone": "(209) 638-7751",
             "img": "/media/cut.webp",
             "alt": "Drywall opened up during a cleanup (illustrative)",
             "zips": [[932, 937], [952, 953]],
@@ -315,7 +315,7 @@ def home():
   <div class="hero-actions"><a class="btn" href="/locations/" data-cursor="Dispatch now">Find my location <span class="arrow">&rarr;</span></a><a class="btn btn--ghost" href="/sms/" data-cursor="Text updates">Get job updates by text</a></div>
 </div></section>
 """
-    org = """<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Havok Restoration","url":"https://havokrestoration.com/","logo":"https://havokrestoration.com/media/logo-day.svg","slogan":"When Havoc Strikes, We're Ready","email":"%s","subOrganization":[{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration Bay Area","url":"https://bayarea.havokrestoration.com/"},{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration of Central PA","url":"https://centralpa.havokrestoration.com/","telephone":"+1-814-809-9833"},{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration of San Diego"},{"@type":"HomeAndConstructionBusiness","name":"Havok Biohazard of Central Valley"}]}</script>""" % S["email"]
+    org = """<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Havok Restoration","url":"https://havokrestoration.com/","logo":"https://havokrestoration.com/media/logo-day.svg","slogan":"When Havoc Strikes, We're Ready","email":"%s","subOrganization":[{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration of the Bay Area","url":"https://bayarea.havokrestoration.com/","telephone":"+1-510-399-2648"},{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration of Central PA","url":"https://centralpa.havokrestoration.com/","telephone":"+1-814-809-9833"},{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration of San Diego","url":"https://sandiego.havokrestoration.com/","telephone":"+1-619-330-8005"},{"@type":"HomeAndConstructionBusiness","name":"Havok Biohazard of Central Valley","url":"https://centralvalley.havokbiohazard.com/","telephone":"+1-209-638-7751"}]}</script>""" % S["email"]
     return page("/", "Havok Restoration | Water, Fire, Mold & Storm Restoration", "Havok Restoration is the local restoration company built on training and technology. Find your Havok location for 24/7 water, fire, mold, storm and biohazard response.", body, org)
 
 
