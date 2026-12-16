@@ -389,7 +389,7 @@ def locations():
 </div></section>
 <section class="section"><div class="wrap"><div class="loc-grid">{loc_cards()}</div></div></section>
 """
-    return page("/locations/", "Find a Havok Restoration Location | Bay Area & Central PA", "Find your local Havok Restoration location. Havok serves the San Francisco Bay Area, San Diego, California's Central Valley and Central Pennsylvania with 24/7 water, fire, mold and storm response.", body)
+    return page("/locations/", "Find a Havok Restoration Location | Bay Area, San Diego, Central Valley & Central PA", "Find your local Havok Restoration location. Havok serves the San Francisco Bay Area, San Diego, California's Central Valley and Central Pennsylvania with 24/7 water, fire, mold and storm response.", body)
 
 
 def contact():
