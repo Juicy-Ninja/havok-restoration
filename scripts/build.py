@@ -29,6 +29,7 @@ SITE = {
             "phone": "",
             "img": "/media/crew.webp",
             "alt": "Havok crew unloading drying equipment at dawn (illustrative)",
+            "zips": [[940, 951]],
         },
         {
             "slug": "central-pa",
@@ -39,6 +40,29 @@ SITE = {
             "phone": "(814) 809-9833",
             "img": "/media/equip.webp",
             "alt": "Air movers and dehumidifier set up in a drying room (illustrative)",
+            "zips": [[150, 168]],
+        },
+        {
+            "slug": "san-diego",
+            "name": "Havok Restoration of San Diego",
+            "region": "San Diego County, California",
+            "areas": "San Diego and surrounding communities",
+            "url": "",
+            "phone": "",
+            "img": "/media/water.webp",
+            "alt": "Standing water on a floor after a pipe failure (illustrative)",
+            "zips": [[919, 921]],
+        },
+        {
+            "slug": "central-valley",
+            "name": "Havok Biohazard of Central Valley",
+            "region": "Central Valley, California",
+            "areas": "Biohazard, trauma, hoarding and specialty cleaning across the Central Valley",
+            "url": "",
+            "phone": "",
+            "img": "/media/cut.webp",
+            "alt": "Drywall opened up during a cleanup (illustrative)",
+            "zips": [[932, 937], [952, 953]],
         },
     ],
 }
@@ -70,7 +94,7 @@ def header(path):
     return f"""<a class="skip" href="#main">Skip to content</a>
 <div class="grid-bg" aria-hidden="true"></div>
 <div class="util"><div class="wrap">
-  <span class="status"><i class="dot"></i>2 markets live · Dispatch 24/7</span>
+  <span class="status"><i class="dot"></i>4 locations live · Dispatch 24/7</span>
   <span class="hide-sm">When havoc strikes, we&rsquo;re ready&reg;</span>
 </div></div>
 <header class="site-header"><div class="wrap">
@@ -82,6 +106,11 @@ def header(path):
     <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
   </div>
 </div></header>"""
+
+
+def locs_json():
+    import json
+    return json.dumps([{k: l[k] for k in ("slug", "name", "url", "phone", "zips")} for l in S["locations"]]).replace("</", "<\\/")
 
 
 def footer():
@@ -134,8 +163,9 @@ def page(path, title, desc, body, extra_head=""):
 {body}
 </main>
 {footer()}
+<script id="havok-locations" type="application/json">{locs_json()}</script>
 <script src="/assets/gsap.min.js" defer></script>
-<script src="/assets/site.js?v=1" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 </body>
 </html>
 """
@@ -145,7 +175,7 @@ def marquees():
     a = ["IICRC-trained crews", "Moisture mapped daily", "Thermal imaging on every water loss", "Photo-documented scope",
          "Insurance-ready reports", "Owner-run territories", "24/7 dispatch", "Job tracking you can see"]
     b = ["Bay Area · Livermore", "Bay Area · Oakland", "Bay Area · San Jose", "Bay Area · San Mateo",
-         "Central PA · Johnstown", "Central PA · Altoona", "Central PA · State College", "Central PA · Greensburg"]
+         "Central PA · Johnstown", "Central PA · Altoona", "Central PA · State College", "San Diego", "Central Valley · Biohazard"]
     row = lambda items: "".join(f"<span>{E(i)}</span>" for i in items) * 2
     return f"""<div class="marquee" aria-hidden="true"><div class="marquee-track">{row(a)}</div></div>
 <div class="marquee marquee--rev" aria-hidden="true"><div class="marquee-track">{row(b)}</div></div>"""
@@ -165,7 +195,7 @@ def locator(compact=False):
 def loc_cards():
     out = []
     for l in S["locations"]:
-        phone_dd = f'<dt>Dispatch</dt><dd><a href="tel:+1{"".join(c for c in l["phone"] if c.isdigit())}" data-cursor="Dispatch now">{l["phone"]}</a></dd>' if l["phone"] else '<dt>Dispatch</dt><dd>On the location site</dd>'
+        phone_dd = f'<dt>Dispatch</dt><dd><a href="tel:+1{"".join(c for c in l["phone"] if c.isdigit())}" data-cursor="Dispatch now">{l["phone"]}</a></dd>' if l["phone"] else ('<dt>Dispatch</dt><dd>On the location site</dd>' if l["url"] else '<dt>Contact</dt><dd>Through our contact page</dd>')
         call = f'<a class="btn btn--ghost" href="tel:+1{"".join(c for c in l["phone"] if c.isdigit())}" data-cursor="Dispatch now">Call {l["phone"]}</a>' if l["phone"] else ""
         out.append(f"""<article class="card loc tilt" data-reveal id="{l['slug']}">
   <div class="loc-img"><img src="{l['img']}" alt="{E(l['alt'])}" loading="lazy" decoding="async" width="1280" height="714"></div>
@@ -173,7 +203,7 @@ def loc_cards():
     <span class="status">Open · Dispatch 24/7</span>
     <h3>{E(l['name'])}</h3>
     <dl><dt>Region</dt><dd>{E(l['region'])}</dd><dt>Serving</dt><dd>{E(l['areas'])}</dd>{phone_dd}</dl>
-    <div class="actions"><a class="btn" href="{l['url']}" data-cursor="Live site">Visit location site <span class="arrow">&nearr;</span></a>{call}</div>
+    <div class="actions">{f'<a class="btn" href="{l["url"]}" data-cursor="Live site">Visit location site <span class="arrow">&nearr;</span></a>' if l["url"] else '<a class="btn" href="/contact/" data-cursor="Contact">Contact this location <span class="arrow">&rarr;</span></a>'}{call}</div>
   </div>
 </article>""")
     out.append("""<article class="card loc tilt" data-reveal>
@@ -217,7 +247,7 @@ def home():
     <div data-reveal>{locator(True)}</div>
     <div class="hero-meta" data-reveal>
       <div><b>24/7</b><span>Live dispatch</span></div>
-      <div><b>2</b><span>Markets open</span></div>
+      <div><b>4</b><span>Locations open</span></div>
       <div><b>1</b><span>Standard, everywhere</span></div>
     </div>
   </div>
@@ -289,8 +319,8 @@ def home():
   <div class="hero-actions"><a class="btn" href="/locations/" data-cursor="Dispatch now">Find my location <span class="arrow">&rarr;</span></a><a class="btn btn--ghost" href="/sms/" data-cursor="Text updates">Get job updates by text</a></div>
 </div></section>
 """
-    org = """<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Havok Restoration","url":"https://havokrestoration.com/","logo":"https://havokrestoration.com/media/logo-day.svg","slogan":"When Havoc Strikes, We're Ready","email":"%s","subOrganization":[{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration Bay Area","url":"https://bayarea.havokrestoration.com/"},{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration of Central PA","url":"https://centralpa.havokrestoration.com/","telephone":"+1-814-809-9833"}]}</script>""" % S["email"]
-    return page("/", "Havok Restoration | Water, Fire, Mold & Storm Restoration", "Havok Restoration is the local restoration company built on training and technology. Find your Havok location for 24/7 water, fire, mold and storm response.", body, org)
+    org = """<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Havok Restoration","url":"https://havokrestoration.com/","logo":"https://havokrestoration.com/media/logo-day.svg","slogan":"When Havoc Strikes, We're Ready","email":"%s","subOrganization":[{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration Bay Area","url":"https://bayarea.havokrestoration.com/"},{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration of Central PA","url":"https://centralpa.havokrestoration.com/","telephone":"+1-814-809-9833"},{"@type":"HomeAndConstructionBusiness","name":"Havok Restoration of San Diego"},{"@type":"HomeAndConstructionBusiness","name":"Havok Biohazard of Central Valley"}]}</script>""" % S["email"]
+    return page("/", "Havok Restoration | Water, Fire, Mold & Storm Restoration", "Havok Restoration is the local restoration company built on training and technology. Find your Havok location for 24/7 water, fire, mold, storm and biohazard response.", body, org)
 
 
 def about():
@@ -363,7 +393,7 @@ def locations():
 </div></section>
 <section class="section"><div class="wrap"><div class="loc-grid">{loc_cards()}</div></div></section>
 """
-    return page("/locations/", "Find a Havok Restoration Location | Bay Area & Central PA", "Find your local Havok Restoration location. Havok serves the San Francisco Bay Area and Central Pennsylvania with 24/7 water, fire, mold and storm response.", body)
+    return page("/locations/", "Find a Havok Restoration Location | Bay Area & Central PA", "Find your local Havok Restoration location. Havok serves the San Francisco Bay Area, San Diego, California's Central Valley and Central Pennsylvania with 24/7 water, fire, mold and storm response.", body)
 
 
 def contact():
@@ -444,7 +474,7 @@ def sms():
     <h2 style="margin-top:0">Program details</h2>
     <table>
       <tr><th>Program</th><td>{b} Customer Texts</td></tr>
-      <tr><th>Sender</th><td>{b} and its local locations (Havok Restoration Bay Area; Havok Restoration of Central PA), including their Habio and Framewell service lines</td></tr>
+      <tr><th>Sender</th><td>{b} and its local locations (Havok Restoration Bay Area; Havok Restoration of Central PA; Havok Restoration of San Diego; Havok Biohazard of Central Valley), including their Habio and Framewell service lines</td></tr>
       <tr><th>Job &amp; service texts</th><td>Appointment confirmations and reminders, crew arrival updates, job status and milestones, requests for photos or documents, estimates, invoices and payment notices, satisfaction surveys. Frequency varies with your job.</td></tr>
       <tr><th>Tips &amp; offers</th><td>Seasonal storm and freeze prep, maintenance tips, promotions. Up to 4 messages per month. Separate opt-in.</td></tr>
       <tr><th>Cost</th><td>Message and data rates may apply. {b} does not charge for texts.</td></tr>
@@ -565,7 +595,7 @@ def privacy():
     content = f"""
 <p class="callout"><strong>The short version:</strong> we collect what you give us so we can help you, we don&rsquo;t sell your personal information, and we never share your mobile number or text message consent with anyone for their marketing.</p>
 <h2 id="who">Who we are</h2>
-<p>This policy covers havokrestoration.com and the {b} text message program, operated by {E(S['legal_name'])} (&ldquo;Havok,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;), and the Havok locations that serve you (Havok Restoration Bay Area and Havok Restoration of Central PA, including their Habio and Framewell service lines).</p>
+<p>This policy covers havokrestoration.com and the {b} text message program, operated by {E(S['legal_name'])} (&ldquo;Havok,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;), and the Havok locations that serve you (Havok Restoration Bay Area, Havok Restoration of Central PA, Havok Restoration of San Diego and Havok Biohazard of Central Valley, including their Habio and Framewell service lines).</p>
 <h2 id="collect">Information we collect</h2>
 <ul>
   <li><strong>Information you give us:</strong> name, email, phone number, ZIP code or property address, details and photos of your property loss, insurance information, and messages you send us.</li>

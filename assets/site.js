@@ -181,13 +181,14 @@
   }
 
   /* ---------- Location finder (ZIP routing) ---------- */
+  let LOCS = [];
+  try { LOCS = JSON.parse(document.getElementById('havok-locations')?.textContent || '[]'); } catch (e) { LOCS = []; }
   const routeZip = (zip) => {
     const z = parseInt(zip.slice(0, 3), 10);
     if (Number.isNaN(z)) return null;
-    if (z >= 940 && z <= 951) return 'bay-area';
-    if (z >= 150 && z <= 168) return 'central-pa';
-    return 'none';
+    return LOCS.find((l) => l.zips.some(([a, b]) => z >= a && z <= b)) || null;
   };
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   document.querySelectorAll('[data-locator]').forEach((form) => {
     const out = form.parentElement.querySelector('.locator-result');
     form.addEventListener('submit', (e) => {
@@ -195,11 +196,14 @@
       const zip = (form.zip.value || '').replace(/\D/g, '').slice(0, 5);
       if (zip.length !== 5) { out.textContent = 'Enter a five-digit ZIP code.'; return; }
       const hit = routeZip(zip);
-      if (hit === 'bay-area') {
-        out.innerHTML = 'ZIP ' + zip + ' is served by <strong>Havok Restoration Bay Area</strong>. <a href="https://bayarea.havokrestoration.com/" data-cursor="Go">Open the Bay Area site</a>.';
-        sfx.routed();
-      } else if (hit === 'central-pa') {
-        out.innerHTML = 'ZIP ' + zip + ' is served by <strong>Havok Restoration of Central PA</strong>. Call <a href="tel:+18148099833" data-cursor="Dispatch now">(814) 809-9833</a> or <a href="https://centralpa.havokrestoration.com/" data-cursor="Go">open the Central PA site</a>.';
+      if (hit) {
+        const parts = [];
+        if (hit.phone) parts.push('Call <a href="tel:+1' + hit.phone.replace(/\D/g, '') + '" data-cursor="Dispatch now">' + esc(hit.phone) + '</a>');
+        if (hit.url) parts.push('<a href="' + esc(hit.url) + '" data-cursor="Go">visit the location site</a>');
+        if (!parts.length) parts.push('<a href="/contact/" data-cursor="Contact">contact us</a> and we\u2019ll connect you');
+        let tail = parts.join(' or ');
+        tail = tail.replace(/^(<a [^>]*>)?([a-z])/, (m, tag, ch) => (tag || '') + ch.toUpperCase());
+        out.innerHTML = 'ZIP ' + zip + ' is served by <strong>' + esc(hit.name) + '</strong>. ' + tail + '.';
         sfx.routed();
       } else {
         out.innerHTML = 'We don\u2019t have a Havok location serving ZIP ' + zip + ' yet. <a href="/contact/" data-cursor="Contact">Tell us where you are</a> and we\u2019ll point you to help.';
