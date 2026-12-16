@@ -13,8 +13,8 @@ SITE = {
     "domain": "https://havokrestoration.com",
     "brand": "Havok Restoration",
     # Legal name and mailing address must match the Telnyx brand registration (EIN record) exactly.
-    "legal_name": "Havok Restoration",
-    "address": "",            # e.g. "123 Main St, Suite 100, Livermore, CA 94550". Hidden while blank.
+    "legal_name": "Havok Restoration LLC",
+    "address": "164 E Spencer Peak Way, Unit A8, Draper, UT 84020",  # As on the IRS CP575 notice. Blank hides it.
     "email": "info@havokrestoration.com",
     "privacy_email": "privacy@havokrestoration.com",
     "updated": "December 16, 2026",
@@ -551,7 +551,7 @@ def terms():
 <h2 id="liability">Disclaimers and limitation of liability</h2>
 <p>The Site is provided &ldquo;as is.&rdquo; To the fullest extent permitted by law, Havok disclaims all warranties about the Site and is not liable for indirect, incidental or consequential damages arising from your use of it.</p>
 <h2 id="law">Governing law</h2>
-<p>These terms are governed by the laws of the state where {E(S['legal_name'])} is organized, without regard to conflict-of-law rules.</p>
+<p>These terms are governed by the laws of the State of Utah, without regard to conflict-of-law rules.</p>
 <h2 id="changes">Changes and contact</h2>
 <p>We may update these terms by posting a new version here. Questions: <a href="mailto:{S['email']}">{S['email']}</a>{(' or ' + E(S['legal_name']) + ', ' + E(S['address'])) if S['address'] else ''}.</p>
 """
