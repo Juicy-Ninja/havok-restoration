@@ -1,0 +1,1619 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/acv-vs-replacement-value-water-damage-depreciation-claims{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/architectural-preservation-after-fire-wilmington-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve{/}?",
+      "destination": "/areas/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/damage-and-restoration-allen-tx{/}?",
+      "destination": "/areas/wilmington/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/damage-and-restoration-bear-de{/}?",
+      "destination": "/areas/bear/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/damage-and-restoration-dover-de{/}?",
+      "destination": "/areas/dover/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/damage-and-restoration-glasgow-de{/}?",
+      "destination": "/areas/glasgow/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/damage-and-restoration-in-brookside-de{/}?",
+      "destination": "/areas/brookside/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/damage-and-restoration-in-delaware-beaches{/}?",
+      "destination": "/areas/delaware-beaches/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/damage-and-restoration-in-smyrna-de{/}?",
+      "destination": "/areas/smyrna/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/damage-and-restoration-middletown-de{/}?",
+      "destination": "/areas/middletown/",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/damage-and-restoration-newark-de{/}?",
+      "destination": "/areas/newark/",
+      "permanent": true
+    },
+    {
+      "source": "/average-costs-for-complete-flood-damage-restoration-in-wilmington-de-low-lying-neighborhoods{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/average-response-times-for-water-damage-restoration-in-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-dehumidification-wilmington-de{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-dehumidifier-sizing-requirements-delaware-moisture-levels{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-flooding-wilmington-delaware-steps-before-water-extraction-arrives{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-mold-prevention-wilmington-de-dehumidification-standards{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-mold-removal-wilmington-de{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-water-damage-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-waterproofing-wilmington-de-french-drain-installation-interior-sealing-methods{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-mold-removal-wilmington-delaware{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/below-grade-water-control-wilmington-delaware-basement-moisture-management{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/below-grade-water-infiltration-wilmington-delaware{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/biohazard-cleaning-services/biohazard-cleanup-and-restoration-services{/}?",
+      "destination": "/sewage-cleanup/",
+      "permanent": true
+    },
+    {
+      "source": "/black-mold-removal-wilmington-delaware-health-risks-epa-treatment-protocols{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/brandywine-creek-emergency-protocol-wilmington-delaware-flood-damage-response-services{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/building-department-standards-wilmington-de-delaware-fire-restoration-permit-requirements{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/burst-pipe-water-damage-wilmington-de-prevention-repair-guide{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/business-interruption-strategies-commercial-fire-restoration{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/category-price-breakdown-wilmington-delaware-water-damage-restoration-cost-analysis{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/christina-river-basin-spring-flooding-preparation-services{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/clay-soil-moisture-solutions-wilmington-de-basement-water-control-systems{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/coastal-humidity-mold-control-wilmington-delaware{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/coastal-storm-surge-preparation-wilmington-delaware-hurricane-water-damage-checklist{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/code-compliant-rewiring-wilmington-delaware-fire-damage-electrical-requirements{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/code-compliant-safety-inspections-wilmington-de-water-damaged-electrical-system-requirements{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/cold-winter-risk-reduction-wilmington-de-fire-prevention-tips-safety{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/colonial-woodwork-restoration-wilmington-de-water-damaged-trim-molding-services{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-restoration-services-delaware{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-restoration-services-delaware/commercial-fire-and-smoke-damage-restoration-services{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-restoration-services-delaware/commercial-mold-damage-restoration-services{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-restoration-services-delaware/commercial-water-damage-and-restoration-services{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-restoration-services{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-water-damage-services-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/complete-claims-documentation-wilmington-delaware-water-damage-insurance-adjuster-checklist{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/complete-recovery-duration-fire-restoration-wilmington-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/concealed-mold-discovery-wilmington-delaware-moisture-mapping{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/concrete-mold-removal-wilmington-delaware{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-havok-restoration-of-dallas{/}?",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/content-salvage-assessment-smoke-contamination-wilmington-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/content-storage-recovery-wilmington-de-fire-damaged-personal-property-restoration{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/coverage-limits-guide-homeowners-insurance-water-damage-exclusions-wilmington-delaware{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/crawl-space-moisture-management-wilmington-de-vapor-barrier-installation{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/creek-overflow-emergency-wilmington-de-flood-damage-response-protocols{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/critical-water-removal-wilmington-delaware{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/delaware-appeals-process-water-damage-claim-denial-solutions{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/delaware-code-fire-requirements-wilmington-structural-repair-building-standards{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/delaware-cold-snap-protection-wilmington-de-pipe-burst-prevention-strategies{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/delaware-homeowner-documentation-fire-damage-insurance-claim-requirements{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/delaware-state-regulations-water-damage-restoration-mold-remediation-wilmington{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/delaware-tenant-landlord-obligations-apartment-fire-damage-responsibilities{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/does-homeowners-insurance-in-wilmington-de-cover-flood-damage-from-brandywine-creek-or-christina-river{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/drywall-water-damage-wilmington-delaware-moisture-testing-replacement-standards{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/ductwork-drying-protocols-wilmington-delaware-hvac-water-damage-mold-prevention{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-board-up-services-wilmington-de-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-board-up-services-wilmington-de{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-board-up-services-wilmington-delaware{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-fire-damage-cleanup-wilmington-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-mold-removal-wilmington-de{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-roof-tarping-wilmington-de-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-roof-tarping-wilmington-de{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-service-cost-analysis-wilmington-delaware-fire-restoration-repair-breakdown{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-storm-damage-repair-wilmington-de-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-storm-damage-repair-wilmington-de{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-water-removal-wilmington-de-restoration-success{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-water-restoration-wilmington-delaware{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/epa-certified-mold-removal-wilmington-de{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/fabric-upholstery-services-wilmington-delaware-smoke-residue-restoration{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fema-approved-flood-damage-restoration-contractors-in-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/financing-payment-options{/}?",
+      "destination": "/financing/",
+      "permanent": true
+    },
+    {
+      "source": "/find-a-havok-restoration-location{/}?",
+      "destination": "/areas/",
+      "permanent": true
+    },
+    {
+      "source": "/finished-basement-flood-damage-restoration-techniques{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/finished-basement-mold-remediation-techniques-wilmington-delaware{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-affected-device-recovery-wilmington-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-affected-wall-solutions-wilmington-de-drywall-repair-vs-replacement{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damage-assessment-wilmington-de-inspection-checklist{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damage-electrical-systems-wilmington-delaware-rewiring-requirements{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damage-health-hazards-wilmington-de{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damage-insurance-claims-wilmington-de-documentation-requirements{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damage-mold-prevention-wilmington-de{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-hardwood-floors-restoration-vs-replacement-guide{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-home-safety-wilmington-re-enter-after-house-fire{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-insulation-removal-wilmington-delaware-asbestos-abatement{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-personal-property-wilmington-de-content-restoration-storage-solutions{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-structural-repairs-wilmington-de{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-windows-wilmington-delaware-replacement-repair{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-prevention-tips-delaware-winter{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-restoration-scams-wilmington-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-smoke-in-ductwork-hvac-decontamination-process{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-soot-on-walls-wilmington-delaware-cleaning-methods{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/firefighter-water-extraction-wilmington-de-post-fire-water-damage-drying{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/first-48-hours-fire-restoration-wilmington-delaware-emergency-service-expectations{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/first-hour-water-emergency-wilmington-delaware{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/flash-flood-extraction-wilmington-delaware-summer-storm-water-damage-services{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/flood-damage-repairs-wilmington-de-properties{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/flood-damage-restoration-wilmington-de-severe-weather{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/flood-mitigation-prevention-systems-wilmington-de-near-brandywine-christina-rivers{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/flooding-insulation-damage-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/french-drain-waterproofing-wilmington-delaware{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/frozen-pipe-emergency-guide-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/frozen-pipe-prevention-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/glass-frame-services-wilmington-delaware-fire-damaged-window-heat-crack-replacement{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/grease-fire-restoration-wilmington-de-kitchen-smoke-damage-cleanup-challenges{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/groundwater-seepage-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hail-damage-roof-inspection-wilmington-de{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hail-damaged-siding-wilmington-de-assessment-replacement-justification{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hail-storm-roof-replacement-wilmington-delaware{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hardwood-floor-water-damage-wilmington-delaware-drying-vs-replacement-guidelines{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/havok-restoration-of-delaware-blog{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/health-hazards-from-contaminated-floodwater-require-professional-remediation-in-wilmington-de-2{/}?",
+      "destination": "/sewage-cleanup/",
+      "permanent": true
+    },
+    {
+      "source": "/health-hazards-from-contaminated-floodwater-require-professional-remediation-in-wilmington-de{/}?",
+      "destination": "/sewage-cleanup/",
+      "permanent": true
+    },
+    {
+      "source": "/hidden-mold-detection-wilmington-de-moisture-mapping{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/hidden-mold-detection-wilmington-de-thermal-imaging-moisture-mapping-techniques{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/historic-brick-home-soot-removal-services-wilmington-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/historic-home-water-management-wilmington-de-foundation-intrusion-hydrostatic-pressure-solutions{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/historic-restoration-methods-wilmington-delaware-plaster-wall-water-damage-techniques{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/home-rebuild-management-wilmington-delaware-fire-damage-reconstruction{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/homeowners-insurance-water-damage-wilmington-delaware-coverage-limits-exclusions{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/hour-fire-damage-restoration-wilmington-de-48-hours{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hour-mold-growth-prevention-wilmington-delaware-post-water-damage{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/hour-service-pricing-wilmington-de-emergency-water-removal-cost-response-fees{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hour-water-damage-restoration-wilmington-de-emergency-response-times{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/house-fire-re-entry-safety-wilmington-de{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/house-fire-structural-analysis-wilmington-de-foundation-integrity-assessment{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/how-wilmingtons-spring-rainfall-and-noreaster-storms-increase-flood-risks{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hurricane-flood-recovery-wilmington-de{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hurricane-preparation-wilmington-de-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hurricane-preparation-wilmington-de{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hurricane-water-damage-wilmington-delaware-preparation-checklist{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hvac-decontamination-protocol-wilmington-de-fire-smoke-ductwork-cleaning{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/hvac-mold-growth-wilmington-delaware-ductwork-cleaning-air-handler-decontamination{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/ice-dam-damage-wilmington-delaware{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/iicrc-salvage-evaluation-water-damaged-carpet-assessment-standards{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/immediate-flood-action-wilmington-delaware{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/immediate-property-security-wilmington-de-emergency-board-up-services-fire-damaged-buildings{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/industrial-water-extraction-wilmington-de-pump-capacity-equipment-specifications{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/insurance-adjuster-documentation-water-damage-claims-checklist-wilmington-de{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/insurance-claim-management{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/is-mold-dangerous-wilmington-de{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/kitchen-fire-smoke-damage-wilmington-delaware-grease-fire-restoration-challenges{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/launching-soon-page{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/leak-mold-growth-wilmington-de{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/legitimate-contractor-selection-wilmington-de-fire-restoration-scam-red-flags-prevention{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/licensed-professional-selection-wilmington-delaware-fire-restoration-contractors{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/lower-level-flood-restoration-wilmington-delaware-finished-basement-drywall-flooring-techniques{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/metal-roof-hail-damage-wilmington-delaware{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/minute-water-crisis-response-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/missing-shingles-wilmington-delaware-emergency-roof-repair-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/missing-shingles-wilmington-delaware-emergency-roof-repair{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/moisture-testing-standards-wilmington-delaware-drywall-water-damage-replacement-criteria{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/mold-after-water-damage-wilmington-de-2{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/mold-after-water-damage-wilmington-de{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/mold-allergies-wilmington-delaware-respiratory-symptoms-indoor-fungal-exposure{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/mold-inspection-wilmington-delaware{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/mold-remediation-wilmington-de{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/mold-removal-process-wilmington-delaware-iicrc-s520-standard-remediation{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/mold-smell-in-house-wilmington-delaware{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/mold-testing-cost-wilmington-delaware{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/nfip-cover-flood-damage-wilmington-de{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/older-home-asbestos-safety-wilmington-delaware-fire-damaged-insulation-removal-abatement{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/ozone-thermal-treatment-wilmington-delaware-smoke-odor-elimination-methods{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/post-firefighter-humidity-control-wilmington-de-fire-damage-mold-prevention-water-management{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/post-water-mold-prevention-wilmington-de-basement-protection{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/pre-insurance-fire-cleanup-wilmington-de{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/preventing-mold-growth-wilmington-delaware-dehumidification-standards{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy{/}?",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/professional-fire-inspection-wilmington-delaware-damage-assessment-checklist-homeowners{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/professional-moisture-assessment-wilmington-de-thermal-imaging-water-damage-detection{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/professional-pump-systems-wilmington-delaware-water-extraction-equipment-capacity-specifications{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/professional-smoke-removal-wilmington-delaware-fire-odor-restoration{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/reconstruction-tarping-wilmington-de-emergency-fire-damaged-roof-repair-services{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-fire-hvac-cleaning-wilmington-de-smoke-damage-restoration-services{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-fire-pipe-testing-wilmington-de{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-restoration-services{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-restoration-services/residential-fire-and-smoke-damage-and-restoration-services{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-restoration-services/residential-mold-damage-and-restoration-services{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-restoration-services/residential-water-damage-and-restoration-services{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-restoration-services/residential-weather-damage-and-restoration-services{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-services{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-services/residential-fire-and-smoke-damage-and-restoration-services{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-services/residential-mold-damage-and-restoration-services{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-services/residential-water-damage-and-restoration-services{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-services/residential-weather-damage-and-restoration-services{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/restoration-decision-guidelines-wilmington-delaware-fire-damaged-hardwood-floor-replacement-vs-repair{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/roof-leak-vs-plumbing-issues-wilmington-de{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/safe-indoor-air-standards-wilmington-de-epa-testing-requirements{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/safe-pipe-warming-wilmington-de-frozen-pipe-thaw-methods-prevent-burst-flooding{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/smoke-contaminated-contents-wilmington-de-fire-damage{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/smoke-damage-restoration-wilmington-de-hvac-system-cleaning-after-fires{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/smoke-odor-removal-wilmington-de-professional-fire-restoration{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/soot-damage-to-electronics-recovery-options{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/soot-removal-wilmington-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/spring-flooding-wilmington-de-christina-river-basin-preparation-response{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/storm-damage-assessment-wilmington-delaware-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/storm-damage-assessment-wilmington-delaware{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/storm-damage-insurance-claims-wilmington-delaware-2{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/storm-damage-insurance-claims-wilmington-delaware{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/storm-damaged-skylights-wilmington-delaware-emergency-leak-prevention-replacement{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/storm-surge-water-recovery-wilmington-delaware-flood-restoration{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/structural-drying-after-major-flood-wilmington-de{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/structural-drying-safety-wilmington-delaware-subfloor-water-damage-restoration-requirements{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/submit-estimate-request{/}?",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/sump-system-failure-solutions-wilmington-de-backup-requirements-flood-prone-delaware-areas{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/thermal-detection-services-wilmington-delaware{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/toxic-mold-symptoms-wilmington-de{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/toxin-risk-fire-homes-wilmington-de-health-hazards-exposure{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wall-cleaning-fire-soot-removal-techniques-wilmington-de{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-after-fire-wilmington-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-depreciation-wilmington-delaware{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-emergency-wilmington-de-what-to-do-in-first-60-minutes{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-insurance-claims-wilmington-delaware-documentation-checklist{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-restoration-contractors-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-restoration-cost-wilmington-delaware{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-restoration-residential-properties-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-to-insulation-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damaged-carpet-wilmington-de-iicrc-s500-standards{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damaged-electrical-systems-wilmington-delaware-safety-inspections-code-requirements{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damaged-hardwood-floors-wilmington-delaware-drying-vs-replacement{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/water-damaged-trim-and-molding-wilmington-delaware-restoration-colonial-era-woodwork{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/water-extraction-and-structural-drying-services-wilmington-de-historic-row-homes{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/water-extraction-services-wilmington-delaware{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/what-basement-waterproofing-solutions-work-best-for-wilmington-de-homes-built-on-delaware-clay-rich-soil{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/what-flood-zones-in-wilmington-de-are-at-highest-risk-for-brandywine-creek-and-christina-river-flooding{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve/business-owners{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve/coroners-funeral-homes{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve/government-and-public-agencies{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve/health-care-facilities-nurses{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve/homeowners-and-community{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve/hotel-rental-car-and-vacation-rental-organizations{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve/industrial-facilities{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve/law-enforcement-first-responders{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/who-we-serve/property-management-organizations{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/why-havok-restoration{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-apartment-fire-damage-tenant-rights-landlord-responsibilities-delaware{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-basement-mold-prevention-humid-summers{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-24-hour-water-emergency-rapid-response-times{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-appliance-leak-mold-dishwasher-washing-machine-water-damage-response{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-basement-window-mold-condensation-control-seal-replacement{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-black-mold-health-risks-removal-requirements{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-ceiling-water-damage-roof-leaks-vs-plumbing-failures{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-chimney-storm-damage-brick-masonry-repair{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-commercial-fire-restoration-mitigation-strategies{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-crawl-space-encapsulation-mold-prevention-system-installation{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-crawl-space-water-damage-vapor-barrier-installation-moisture-control{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-emergency-water-removal-cost{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-fire-damage-reconstruction{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-fire-damaged-foundation-assessment{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-fire-damaged-plumbing-pipe-integrity-testing{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-fire-restoration-costs{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-flood-damage-restoration-emergency-response-protocol{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-foundation-mold-growth{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-foundation-water-intrusion-hydrostatic-pressure-management-historic-homes{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-freeze-thaw-cycles-pipe-bursts-water-damage{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-frozen-pipe-thaw-safe-warming-methods{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-hail-damage-gutters-dent-removal-vs-replacement{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-hail-damage-insurance-claim{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-hail-damage-windows-repair{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-high-wind-damage-structural-assessment-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-high-wind-damage-structural-assessment{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-humid-subtropical-climate-mold-growth-after-water-damage{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-hvac-water-damage-ductwork-drying-mold-prevention-protocols{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-mold-containment-negative-air-pressure-hepa-filtration-requirements{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-pipe-burst-mold-prevention-emergency-drying{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-plaster-wall-water-damage-restoration-techniques{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-roof-leak-mold-attic-inspection-remediation-storm-damage{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-roof-wind-uplift-delaware-building-code-requirements-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-roof-wind-uplift-delaware-building-code-requirements{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-smoke-odor-elimination-thermal-fogging-ozone-treatment-methods{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-smoke-residue-furniture-restoration{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-soffit-fascia-wind-damage-repair-restoration{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-sump-pump-mold-prevention{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-tree-damage-emergency-removal-structural-repair-services{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-tree-damage-emergency-removal-structural-repair{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-water-damage-claim-denied-appeals-process{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-weather-damage-contractor-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-weather-damage-contractor{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-de-wind-damage-prevention-hurricane-straps-roof-reinforcement-options{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-air-quality-testing-after-fire-epa-standards{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-basement-window-well-flooding-drainage-solutions-waterproofing{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-crawl-space-mold-vapor-barrier-installation-ventilation-solutions{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-fire-damaged-roof-repair{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-fire-restoration-contractors{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-flood-mold-remediation{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-hail-storm-damage-roof-shingle-bruise-insurance-requirements{/}?",
+      "destination": "/insurance/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-historic-home-fire-restoration{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-mold-remediation-procedures{/}?",
+      "destination": "/mold-remediation/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-noreaster-damage-restoration-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-noreaster-damage-restoration{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-storm-cleanup-services-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-storm-cleanup-services{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-storm-water-damage-recovery-services{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-subfloor-water-damage-structural-drying-requirements{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-summer-storm-damage-water-extraction-services{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-sump-pump-failure-backup-requirements-flood-prone-areas{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-delaware-water-damage-assessment{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-fire-damage-drywall-repair-vs-replace{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-fire-restoration-permits-delaware-building-department-requirements{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-fire-restoration-timeline{/}?",
+      "destination": "/fire-smoke-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wind-damage-roof-repair-wilmington-delaware-shingle-replacement-2{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wind-damage-roof-repair-wilmington-delaware-shingle-replacement{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wind-damage-to-gutters-wilmington-delaware-fascia-repair-gutter-replacement{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/wind-damaged-siding-repair-wilmington-delaware{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/window-well-flood-solutions-wilmington-de-basement-drainage-waterproofing-services{/}?",
+      "destination": "/storm-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/winter-pipe-burst-prevention-wilmington-de{/}?",
+      "destination": "/water-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/year-round-humidity-control-wilmington-delaware-basement-dehumidification-maintenance{/}?",
+      "destination": "/dry-out/",
+      "permanent": true
+    }
+  ]
+}
